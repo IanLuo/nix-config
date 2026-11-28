@@ -18,6 +18,7 @@
         ax
         opencode2
         codex
+        omp
       ];
     };
 }
