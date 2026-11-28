@@ -41,11 +41,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795779561,
-        "narHash": "sha256-vh2twvI3Q/GTx/tw7XDcATFbLpTl7KdAtfhTgkZgIjE=",
+        "lastModified": 1795846006,
+        "narHash": "sha256-eEPE3m1JYh8cEtucI4xw2JzpjlLSG0pMtQ/elsSzHt8=",
         "owner": "IanLuo",
         "repo": "cap",
-        "rev": "0c7a39bdd2cdfc24c7eeedd58843f59c8a810cd1",
+        "rev": "104252fa7b0e1e7196ff511cd602ab3eac6a3348",
         "type": "github"
       },
       "original": {
