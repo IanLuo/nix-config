@@ -9,10 +9,10 @@
       package = pkgs.ghostty-bin;
       settings = {
         background = "192330"; # nightfox bg
-        # background-opacity = 1; 
-        # background-blur-radius = 30;
+        background-opacity = 0.95; 
+        background-blur-radius = 10;
         font-family = "FiraCode Nerd Font Mono";
-        font-size = 13;
+        font-size = 14;
         macos-titlebar-style = "hidden";
       };
     };
