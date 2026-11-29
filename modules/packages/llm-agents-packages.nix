@@ -19,6 +19,8 @@
         opencode2
         codex
         omp
+        paseo
+        orca
       ];
     };
 }
