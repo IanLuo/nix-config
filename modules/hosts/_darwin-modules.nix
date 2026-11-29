@@ -9,6 +9,7 @@ with config.flake.modules.homeManager; [
   ianluo-tools-packages
   pi-harness
   herdr
+  orca
   ollama
   cli
   shell
