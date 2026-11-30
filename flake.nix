@@ -23,7 +23,9 @@
     # In-house tools, from GitHub. No follows: each pins the nixpkgs its build
     # was tested against (fs and memstore need go_1_27 from that pin).
     observe.url = "github:IanLuo/observe";
-    fs.url = "github:IanLuo/fs";
+    # Local git while HTTPS is broken and SSH fetch is slow. The lock pins the
+    # same commit pushed to GitHub; move this back to the remote when it is fast.
+    fs.url = "git+file:///Users/ianluo/Documents/apps/fs?ref=master";
     memstore.url = "github:IanLuo/memstore";
   };
 

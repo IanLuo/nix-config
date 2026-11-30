@@ -22,7 +22,9 @@
         if [ -L "$app" ]; then
           run rm -f "$app"
         fi
-        if [ ! -e "$app" ] || [ -f "$marker" ]; then
+        if [ -e "$app" ] && [ ! -w "$app" ]; then
+          echo "tailscale: leaving /Applications/Tailscale.app alone (not writable by $USER)"
+        elif [ ! -e "$app" ] || [ -f "$marker" ]; then
           run rm -rf "$app"
           run /usr/bin/ditto "$src" "$app"
           run touch "$marker"
