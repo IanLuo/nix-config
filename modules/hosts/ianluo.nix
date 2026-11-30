@@ -7,6 +7,7 @@ in {
   flake.homeConfigurations.ianluo = inputs.home-manager.lib.homeManagerConfiguration {
     pkgs = config.repo.mkPkgs system;
     modules = darwinModules ++ [
+      config.flake.modules.homeManager.tailscale
       {
         assertions = [
           {

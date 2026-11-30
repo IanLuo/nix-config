@@ -23,6 +23,9 @@
           # database clients — dblab (TUI browser/editor, saved profiles) + usql (universal SQL REPL)
           dblab
           usql
+          # tailscale CLI + tailscaled. On darwin only userspace mode works
+          # (--tun=userspace-networking); full system VPN needs the app.
+          tailscale
           # nix-ecosystem tooling
           nix-direnv
           any-nix-shell

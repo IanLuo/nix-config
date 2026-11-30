@@ -12,7 +12,5 @@
         core.editor = "vi";
       };
     };
-
-    programs.tmate.enable = true;
   };
 }
